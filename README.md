@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Hawkai is a software platform that delivers monetary policy communications quickly, aggregating central bank speeches, press conferences, and policy statements. It provides real‑time transcription, automated summarization, sentiment analysis, and instant comparison of policy statements, helping markets stay ahead of official releases.
+Hawkai provides a macro research platform that automates the collection, summarization, and analysis of central bank monetary policy communications. The service streams low‑latency transcriptions of press conferences, aggregates global central bank speeches, and offers instant comparisons of policy statements. By leveraging real‑time captioning and AI‑driven sentiment analysis, Hawkai delivers insights up to seconds before newswire headlines, helping market participants react faster to policy changes.
 
-**Areas:** Macro Research · Central Bank · Real-time Transcription · Policy Forecasts
+**Areas:** Monetary Policy · Real‑time Transcription
 
 ## Hawkai on APIs.io
 
 Everything profiled for Hawkai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hawkai/](https://apis.io/providers/hawkai/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Hawkai API](https://apis.io/apis/hawkai/hawkai-api/) — Provides macro research data and monetary policy communications.
 
 ### Published properties
 
@@ -90,15 +86,15 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.hawkai.com)
+- [Website](https://hawkai.com)
 
 ## API Evangelist rating
 
-**Kin Score 3.5** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 3.4** — minimal · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 44.6 |
+| Discoverability | 35.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
@@ -136,7 +132,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Banking & Open Finance
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hawkai/](https://apis.io/providers/hawkai/).
 
